@@ -1,0 +1,9 @@
+{
+  "installed": false,
+  "reason": "Sandbox single-file permission mount failure; alternate tool filesystem is read-only outside workspace",
+  "config_changed": false,
+  "build_passed": true,
+  "core_runtime_tests": "passed before desktop-shell addition",
+  "desktop_shell_lifecycle_tests": "passed",
+  "desktop_shell_live_test": "blocked by sandbox socket restrictions"
+}
